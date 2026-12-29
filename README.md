@@ -16,8 +16,8 @@ Istanbul Technical University
 #### Tools
 - https://github.com/dorukgezici/ituscheduler ![GitHub Repo stars](https://img.shields.io/github/stars/dorukgezici/ituscheduler?style=social) - course scheduler
 - https://github.com/fatihaltinpinar/itu_prerequisites ![GitHub Repo stars](https://img.shields.io/github/stars/fatihaltinpinar/itu_prerequisites?style=social) - prerequisite graph
-- https://github.com/AktugHakan/NinovaArsivci ![GitHub Repo stars](https://img.shields.io/github/stars/AktugHakan/NinovaArsivci?style=social) - bulk download of your Ninova files
-- https://github.com/yatuk/itu-mcp ![GitHub Repo stars](https://img.shields.io/github/stars/yatuk/itu-mcp?style=social) - MCP server for Ninova and student info
+- https://github.com/AktugHakan/NinovaArsivci ![GitHub Repo stars](https://img.shields.io/github/stars/AktugHakan/NinovaArsivci?style=social) - bulk download of your Ninova files (unofficial, requires ITU login; do not pass your password as a command-line argument, review the code before use)
+- https://github.com/yatuk/itu-mcp ![GitHub Repo stars](https://img.shields.io/github/stars/yatuk/itu-mcp?style=social) - MCP server for ITU services (unofficial; public data works without login; with ITU login it can also send mail, upload homework and edit your OBS profile, and data goes to the AI assistant you use; review its security settings first)
 - https://github.com/nnr-root/itu-archive ![GitHub Repo stars](https://img.shields.io/github/stars/nnr-root/itu-archive?style=social) - past course schedules
 - https://github.com/keepdying/itu-web-archive ![GitHub Repo stars](https://img.shields.io/github/stars/keepdying/itu-web-archive?style=social) - past course schedules
 - https://github.com/tarikbacak/ITU-web-hosting ![GitHub Repo stars](https://img.shields.io/github/stars/tarikbacak/ITU-web-hosting?style=social) - web.itu.edu.tr hosting guide
@@ -171,17 +171,12 @@ Istanbul Technical University
 - [Haluk Sesigür - Mukavemet](https://web.itu.edu.tr/~haluk/mukavemet.html)
 - [Çelik Yapılar](https://web.itu.edu.tr/haluk/celik/celik.html)
 - [STA201 Statik](https://web.itu.edu.tr/~kurtcebece/21951sta201.htm)
-- [Abdullah Gedikli - DNK201, STA202, MEK205](https://web.itu.edu.tr/gedikliab/lectures/)
 
 ## Geomatics Engineering
 - https://github.com/melihsafacelik/Spatial-Analysis-and-Algorithms-in-GIS ![GitHub Repo stars](https://img.shields.io/github/stars/melihsafacelik/Spatial-Analysis-and-Algorithms-in-GIS?style=social) - GEO312
 - https://github.com/canmike/Photogrammetry-I-Calculations ![GitHub Repo stars](https://img.shields.io/github/stars/canmike/Photogrammetry-I-Calculations?style=social) - GEO309E
 - https://github.com/canmike/gis-project ![GitHub Repo stars](https://img.shields.io/github/stars/canmike/gis-project?style=social)
 - https://github.com/DiyarGT94/geomatics-coursework ![GitHub Repo stars](https://img.shields.io/github/stars/DiyarGT94/geomatics-coursework?style=social)
-
-## Geological Engineering
-#### From Instructor
-- [Okan Tüysüz](https://web.itu.edu.tr/~tuysuz/Ders_Notlar.html)
 
 ## Industrial Engineering
 #### From Instructor
@@ -194,8 +189,10 @@ Istanbul Technical University
 
 ## Physics Engineering
 - https://github.com/d4ws/FIZ272E ![GitHub Repo stars](https://img.shields.io/github/stars/d4ws/FIZ272E?style=social)
-- https://github.com/susyexists/EBT617E ![GitHub Repo stars](https://img.shields.io/github/stars/susyexists/EBT617E?style=social)
-- https://github.com/susyexists/EBT546E ![GitHub Repo stars](https://img.shields.io/github/stars/susyexists/EBT546E?style=social)
+
+## Energy Institute (Graduate)
+- https://github.com/susyexists/EBT617E ![GitHub Repo stars](https://img.shields.io/github/stars/susyexists/EBT617E?style=social) - computational condensed matter physics
+- https://github.com/susyexists/EBT546E ![GitHub Repo stars](https://img.shields.io/github/stars/susyexists/EBT546E?style=social) - quantum physics of materials
 
 ## Mathematics Engineering
 - https://drive.google.com/drive/u/0/folders/0B1Xqn1FNdYpRTlBxb2NpQTh4d1k
